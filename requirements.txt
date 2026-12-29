@@ -1,0 +1,8 @@
+# No third-party runtime dependencies: the auditor uses only the Python
+# standard library (http.client, ssl, socket, argparse, json).
+#
+# Nothing to install. The line below keeps `pip install -r requirements.txt`
+# a no-op instead of an error.
+#
+# Optional, for development only:
+#   pytest>=7.4      # if you prefer pytest over the built-in unittest runner

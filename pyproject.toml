@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "security-headers-auditor"
+version = "1.0.0"
+description = "Audit the security headers, TLS, redirects and information leaks of a live website"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Waleed Abdel Maqsoud" }]
+keywords = ["security", "headers", "csp", "hsts", "tls", "audit", "pentest", "web-security"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+security-audit = "security_audit.cli:main"
+
+[tool.setuptools]
+packages = ["security_audit"]
